@@ -1,0 +1,39 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&display=swap');
+
+:root { font-family: 'DM Sans', sans-serif; color: #0c0c0c; background: #f3f2f0; }
+* { box-sizing: border-box; }
+body { margin: 0; }
+a { color: inherit; text-decoration: none; }
+
+.hero { position: relative; isolation: isolate; min-height: 100svh; overflow: hidden; padding: 14px 4.25vw 0; background: #e8e8e6; }
+.hero::before { position: absolute; z-index: -2; inset: -14px; content: ''; background: url('/ChatGPT Image Jul 28, 2026, 12_42_45 PM.png') center / cover no-repeat; filter: blur(0px); }
+.hero::after { position: absolute; z-index: -1; inset: 0; content: ''; background: rgb(255 255 255 / 100%); }
+.nav { position: relative; z-index: 2; height: 62px; display: flex; align-items: center; justify-content: space-between; padding: 0 22px; background: rgb(255 255 255 / 88%); border-radius: 0 0 10px 10px; box-shadow: 0 12px 24px rgb(0 0 0 / 10%); }
+.brand { display: flex; align-items: center; gap: 8px; font-size: 20px; font-weight: 600; letter-spacing: -.8px; }
+.brand__mark { font-size: 31px; line-height: 1; transform: rotate(45deg); }
+.nav__links { display: flex; gap: clamp(20px, 4vw, 52px); font-size: 14px; }
+.nav__cta, .learn-more { display: inline-flex; align-items: center; gap: 12px; font-weight: 600; font-size: 14px; }
+.nav__cta { min-width: 145px; justify-content: center; height: 44px; border-radius: 5px; background: #fff; box-shadow: 0 6px 14px rgb(0 0 0 / 17%); }
+.nav__cta span, .learn-more span { font-size: 22px; line-height: 0; }
+
+.hero__content { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr minmax(390px, .92fr) 1fr; align-items: center; min-height: calc(100svh - 76px); }
+.hero__intro { position: relative; z-index: 1; align-self: center; padding-bottom: 4vh; transform: translateY(32px); }
+.eyebrow { margin: 0 0 16px; color: #777; font-family: 'DM Mono', monospace; font-size: 10px; letter-spacing: .15em; }
+h1 { margin: 0; font-size: clamp(48px, 5.15vw, 82px); font-weight: 400; line-height: .92; letter-spacing: -.075em; }
+h1 em { display: inline-block; font-family: 'Playfair Display', Georgia, serif; font-weight: 400; letter-spacing: -.08em; }
+h1 em:last-child { padding-left: clamp(90px, 11vw, 180px); }
+.hero__line { display: block; width: 230px; height: 3px; margin-top: 28px; background: #111; }
+.hero__values-wrap { position: relative; width: min(24vw, 360px); height: 116px; margin-top: 14px; overflow: hidden; }
+.hero__values { position: absolute; display: block; width: 100%; top: -58px; left: 0; mix-blend-mode: screen; }
+
+.cube-stage { position: relative; z-index: 2; height: min(74svh, 670px); overflow: hidden; clip-path: ellipse(43% 50% at 50% 50%); }
+.cube { position: absolute; display: block; width: 235%; max-width: none; height: auto; top: 50%; left: 50%; transform: translate(-50%, -50%); mix-blend-mode: normal; filter: contrast(1.12) saturate(1.18) drop-shadow(0 20px 18px rgb(0 0 0 / 20%)); user-select: none; }
+
+.hero__fact { position: relative; z-index: 1; width: min(250px, 100%); justify-self: end; align-self: end; margin-bottom: max(7vh, 54px); }
+.hero__fact strong { display: block; font-size: clamp(53px, 5vw, 74px); font-weight: 400; letter-spacing: -.08em; line-height: .9; }
+.hero__fact h2 { margin: 15px 0 12px; font-size: 22px; font-weight: 400; letter-spacing: -.05em; }
+.hero__fact p { margin: 0 0 28px; color: #626262; font-size: 13px; line-height: 1.45; }
+.learn-more { padding: 12px 17px; border-radius: 4px; color: #fff; background: #090909; }
+
+@media (max-width: 850px) { .hero { padding: 10px 20px 0; } .nav__links { display: none; } .hero__content { grid-template-columns: 1fr; grid-template-rows: auto 1fr auto; min-height: auto; padding-top: 80px; } .hero__intro { text-align: center; padding: 0; transform: translateY(18px); } h1 em:last-child { padding-left: 0; } .hero__line { margin-inline: auto; } .hero__values-wrap { width: min(65vw, 360px); margin-inline: auto; } .cube-stage { grid-row: 2; height: min(64svh, 540px); margin-top: -35px; } .hero__fact { grid-row: 3; justify-self: center; text-align: center; margin: -45px 0 30px; } .learn-more { justify-content: center; } }
+@media (max-width: 480px) { .nav { padding: 0 14px; } .brand { font-size: 18px; } .nav__cta { min-width: 112px; font-size: 12px; } h1 { font-size: 48px; } .cube-stage { height: 470px; } .cube { width: 270%; } }
